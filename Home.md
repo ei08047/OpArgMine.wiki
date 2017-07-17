@@ -1,4 +1,4 @@
 Welcome to the OpArgMine wiki!
 
 
-[Bibliography](/OpArgMine/wiki/bibliography)
+[Bibliography](/ei08047/OpArgMine/wiki/bibliography)
