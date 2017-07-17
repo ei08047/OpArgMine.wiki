@@ -1,4 +1,4 @@
 Welcome to the OpArgMine wiki!
 
 
-[Bibliography](/literature)
+[Bibliography](/OpArgMine/wiki/literature)
